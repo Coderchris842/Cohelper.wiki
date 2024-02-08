@@ -1,1 +1,1 @@
-* [intput]()
+* [intput](https://github.com/Coderchris842/Cohelper/wiki/Intput)
