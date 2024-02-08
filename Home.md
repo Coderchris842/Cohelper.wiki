@@ -1,3 +1,3 @@
 Welcome to the Cohelper wiki!
 
-[Methods](github.com)
+[Methods](https://github.com/Coderchris842/Cohelper/wiki/Methods)
